@@ -25,9 +25,7 @@ My work covers the full lifecycle of AI solutions:
 
 I have experience in academic and applied AI projects involving machine learning, model fine-tuning, integrated data analysis, sensor data, and multidisciplinary collaboration.
 
-<div align="center">
-
-<img src="https://static.wikia.nocookie.net/dragonball/images/e/ed/KidGohanDoingHomework.gif/revision/latest?cb=20110507014259" width="260" alt="Kid Gohan doing homework" />
+<div align="center"><img src="https://media1.tenor.com/m/vsPomXV3SkoAAAAC/coffee-computer.gif" width="360" alt="Gohan working on his laptop" />
 
 </div>
 
