@@ -25,7 +25,7 @@ My work covers the full lifecycle of AI solutions:
 
 I have experience in academic and applied AI projects involving machine learning, model fine-tuning, integrated data analysis, sensor data, and multidisciplinary collaboration.
 
-<div align="center"><img src="https://media1.tenor.com/m/vsPomXV3SkoAAAAC/coffee-computer.gif" width="360" alt="Gohan working on his laptop" />
+<div align="center"><img src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExYzhydW44ZGw1ODQ2NGQ2enVpeHhrdnZwaTluM2V6dnJzMTBhZGRnYiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/13sK2LHnXFx5za/giphy.webp" width="360" alt="Kid Gohan studying" />
 
 </div>
 
