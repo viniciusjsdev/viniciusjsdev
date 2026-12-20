@@ -36,7 +36,7 @@ I have experience in academic and applied AI projects involving machine learning
 | Project | Focus |
 | --- | --- |
 | **The Impacts of Air Pollution on Health** | Real-time sensor data analysis. Published in [Revista CIPPUS (2026)](https://revistas.unilasalle.edu.br/index.php/Cippus/article/view/12385). |
-| **Failure Prediction in Electric Motors** | Machine learning applied to industrial data |
+| **[Classification and Anomaly Detection in Vibration Signals](https://static.even3.com/anais/1264386.pdf?v=639096304073389792)** | Machine learning for industrial fault detection. Published in the proceedings of the II UniSENAI-SP Congress (2026). |
 | **Fine-Tuning Qwen with QLoRA** | Financial and industrial data analysis |
 | **[Karya](https://github.com/viniciusjsdev/karya)** | Open-source framework for AI-assisted software engineering, from project context and specs to testing and review. |
 | **FREnTE Exchange Program** | Brazil-USA research collaboration with UFMS, SENAI-SP, Georgia Southern University, and ISI Biomass |
